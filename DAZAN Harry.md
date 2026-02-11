@@ -4,9 +4,12 @@ Formulaire simple avec page de bienvenue.
 
 ## Technologies
 
-- HTML
-- CSS
+* HTML
+* CSS
 
 ## Auteur
 
 Ton Nom DAZAN Harry
+
+DAZAN Harry
+
