@@ -1,0 +1,41 @@
+body{
+   
+   place-items: center;
+   display: grid;
+  
+
+  
+}
+button{
+    border:1px solid blanchedalmond ;
+    background-color:rgb(43, 191, 24) ;
+    border-radius:9px ;
+    color: rgb(236, 239, 236);
+    place-items: center;
+    padding: 5px;
+    
+    
+}
+a :hover{
+    text-transform: uppercase; 
+   
+}
+a{
+    place-content: center;
+    
+     transition: text-transform 0.3s ease;
+     text-align: center;
+}
+div{
+    border: 2px solid grey; place-items: center;
+   display: grid;
+   padding: 50px;
+   margin: 120px;
+   border-radius: 5px;
+   box-shadow: 5px 5px 5px black;
+   background-color: bisque;
+  }
+  form{
+     place-items: center;
+   display: grid;
+  }
